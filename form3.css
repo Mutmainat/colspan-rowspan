@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+h1{
+    text-align: center;
+    color: black;
+    margin: 100px;
+    font-size: 3rem;
+    margin-bottom: 400px;
+}
+form{
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+    padding: 50px 40px;
+    width: 100%;
+    max-width: 800px;
+}
+label{
+    display: block;
+    margin-top: 10px;
+    color: brown;
+    font-weight: 600;
+    font-size: 1rem;
+}
+.container{
+    display: flex;
+    gap: 10px;
+}
+input, select, textarea{
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid black;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+textarea{
+    resize: vertical;
+    min-height: 100px;
+}
+.checkbox-group{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 25px 0 30px 0;
+}
+.checkbox-group input{
+    width: auto;
+    margin-top: 4px;
+    accent-color: #3ba2f6;
+    margin-top: 16px;
+}
+.checkbox-group label{
+    font-weight: normal;
+    line-height: 1.5;
+    color: #4b5563;
+}
+.checkbox-group a{
+    color: #2563eb;
+    text-decoration: none;
+}
+.checkbox-group a:hover{
+    text-decoration: underline;
+}
+button{
+    width: 100%;
+    background: blue;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 10px;
+}
+button:hover{
+    background-color: green;
+}

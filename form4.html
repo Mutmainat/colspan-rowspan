@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form3.css">
+</head>
+<body>
+    <h1>Create Your Account</h1>
+    <form action="">
+        <div class="container">
+            <label for="first name">First Name</label>
+            <input type="text" id="name" required>
+            <label for="last name">Last Name</label>
+            <input type="text" id="name" required>
+            <label for="middle name">Middle Name</label>
+            <input type="text" id="name" required>
+        </div>
+        <label for="email">Your Email</label>
+        <input type="email" id="email" required>
+        <label for="password">Your Password</label>
+        <input type="password" id="password" required>
+        <label for="d.o.b">Date of Birth</label>
+        <input type="date" id="d.o.b" required>
+        <label for="username">Username</label>
+        <input type="text" id="username" required placeholder="choose a username">
+        <label for="email">Email</label>
+        <input type="email" id="email" required placeholder="your.email@example.com">
+        <label for="password">Password</label>
+        <input type="password" id="password" required placeholder="at least 8 characters">
+        <label for="age">Age</label>
+        <input type="number" id="age" required placeholder="18">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="+234 701 894 4532">
+        <label for="country">Country</label>
+        <select name="country" id="country" required>
+            <option value="">Select Country</option>
+            <option value="ng">Nigeria</option>
+            <option value="ke">Kenya</option>
+            <option value="za">South Africa</option>
+            <option value="gh">Ghana</option>
+            <option value="za">Zambia</option>
+        </select>
+        <label for="Message">Message</label>
+        <textarea name="Message" id="Message"></textarea>
+        <div class="checkbox-group">
+            <input type="checkbox" id="terms" required>
+            <label for="terms">I agree with the <a href="#">terms of service</a> and <a href="#">privacy policy</a></label>
+        </div>
+        <button type="submit">Sign in</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form2.css">
+</head>
+<body>
+   <h1>Create Account</h1> 
+   <form action="">
+    <label for="username">Username</label>
+    <input type="text" id="username" required placeholder="choose a username">
+    <label for="email">Email</label>
+    <input type="email" id="email" required placeholder="your.email@example.com">
+    <label for="password">Password</label>
+    <input type="password" id="password" required placeholder="at least 8 characters">
+    <div class="form-row">
+        <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" required placeholder="18">
+        </div>
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+234 800 000 3400">
+        </div>
+    </div>
+    <label for="country">Country</label>
+    <select name="country" id="country" required>
+        <option value="">select country</option>
+        <option value="ng">Nigeria</option>
+        <option value="gh">Ghana</option>
+        <option value="ke">Kenya</option>
+        <option value="za">South Africa</option>
+        <option value="other">Other</option>
+    </select>
+    <div class="checkbox-group">
+        <input type="checkbox" id="terms" required>
+        <label for="terms">I agree with the <a href="#">terms of service</a> and <a href="#">privacy policy</a></label>
+    </div>
+    <button type="submit">Sign in</button>
+   </form>
+</body>
+</html>
