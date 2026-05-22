@@ -7,33 +7,38 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>CSS animation learning</h1>
-    <div class="demo-container">
-        <div class="box fade-in">
-            <h3>fade-in</h3>
+   <h1>Create Account</h1> 
+   <form action="">
+    <label for="username">Username</label>
+    <input type="text" id="username" required placeholder="choose a username">
+    <label for="email">Email</label>
+    <input type="email" id="email" required placeholder="your.email@example.com">
+    <label for="password">Password</label>
+    <input type="password" id="password" required placeholder="at least 8 characters">
+    <div class="form-row">
+        <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" required placeholder="18">
         </div>
-        <div class="box slide-in">
-            <h3>slide from left</h3>
-        </div>
-        <div class="box bounce">
-            <h3>bounce</h3>
-        </div>
-        <div class="box rotate">
-            <h3>rotate 360</h3>
-        </div>
-        <div class="box pulse">
-            <h3>pulse(scale)</h3>
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+234 800 000 3400">
         </div>
     </div>
-    <div class="info">
-        <h2>teaching point</h2>
-        <p>change values in <code>style.css</code>to experiment</p>
-        <ul>
-            <li><code>animation duration</code></li>
-            <li><code>animation iteration count</code>(infinite)</li>
-            <li><code>animation timing function</code>(ease,linear,ease-in-out)</li>
-            <li><code>animation delay</code></li>
-        </ul>
+    <label for="country">Country</label>
+    <select name="country" id="country" required>
+        <option value="">select country</option>
+        <option value="ng">Nigeria</option>
+        <option value="gh">Ghana</option>
+        <option value="ke">Kenya</option>
+        <option value="za">South Africa</option>
+        <option value="other">Other</option>
+    </select>
+    <div class="checkbox-group">
+        <input type="checkbox" id="terms" required>
+        <label for="terms">I agree with the <a href="#">terms of service</a> and <a href="#">privacy policy</a></label>
     </div>
+    <button type="submit">Sign in</button>
+   </form>
 </body>
 </html>
